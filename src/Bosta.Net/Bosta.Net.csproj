@@ -10,7 +10,7 @@
     <Description>.NET SDK for the Bosta shipping API — create and track deliveries, manage pickups, COD, AWB printing, and more.</Description>
     <PackageId>Bosta.Net</PackageId>
     <PackageIcon>icon.png</PackageIcon>
-    <Authors>SENESO</Authors>
+    <Authors>Eslam Ashraf</Authors>
     <Company>SENESO</Company>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/SENESO/Bosta.Net</PackageProjectUrl>
